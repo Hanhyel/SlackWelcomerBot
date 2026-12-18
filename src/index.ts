@@ -15,10 +15,10 @@ const app = new App({
         }
     });
 
-    app.command('/meow', async ({command, ack, say}) =>{
-        await ack
+    app.command('/meow', async ({command, ack, respond}) =>{
+        await ack()
 
-        await say(`meowwwwwwwwwwwww`)
+        await respond(`meowwwwwwwwwwwww`)
 
     });
 
