@@ -11,12 +11,14 @@ const app = new App({
 (async () => {
     app.event('member_joined_channel', async ({event, say, client}) =>{
         if (event.channel === process.env.CHANNEL_ID) {
-            await say(`Welcome <@${event.user}>`)
-            await client.reactions.add({
+            const msg = await say(`Welcome <@${event.user}>`)
+            if (msg.ts) {
+                await client.reactions.add({
                 channel: event.channel,
                 name: 'heart',
-                timestamp: event.event_ts
-            })
+                timestamp: msg.ts
+            });
+            }
         }
     });
 
