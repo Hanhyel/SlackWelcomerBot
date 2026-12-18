@@ -15,7 +15,7 @@ const app = new App({
         }
     });
 
-    app.command('/meow', async ({command, ack, respond}) =>{
+    app.command('/make-it-meow', async ({command, ack, respond}) =>{
         await ack()
 
         await respond(`meowwwwwwwwwwwww`)
