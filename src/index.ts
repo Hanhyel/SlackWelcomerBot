@@ -10,6 +10,7 @@ const app = new App({
 
 (async () => {
     app.event('member_joined_channel', async ({event, say, client}) =>{
+        console.log("JOIN EVENT:", event.channel, "EXPECTED:", process.env.CHANNEL_ID);
         if (event.channel === process.env.CHANNEL_ID) {
             const msg = await say(`Welcome <@${event.user}>`)
             if (msg.ts) {
