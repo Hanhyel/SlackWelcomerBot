@@ -8,4 +8,5 @@ https://hackclub.enterprise.slack.com/archives/C0CTUEVQFAP
 
 Apps used:
 VS Code
+
 Clip Studio (to draw the profile picture)
